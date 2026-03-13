@@ -4,7 +4,7 @@ A responsive photo gallery built using **React, Vite, and Tailwind CSS**.
 The application fetches photos from the Picsum API, displays them in a responsive grid, and allows users to search and favourite photos.
 
 ---
-demo link---> 
+demo link---> https://photo-gallery-web-app.vercel.app
 
 ##  Features
 
